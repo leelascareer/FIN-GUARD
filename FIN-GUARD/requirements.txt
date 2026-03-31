@@ -1,0 +1,28 @@
+# --- Core Agentic Framework ---
+llama-index==0.14.16
+llama-index-core==0.14.17
+llama-index-workflows==2.16.1
+
+# --- AWS Bedrock & Anthropic Models ---
+llama-index-llms-bedrock-converse==0.14.2
+llama-index-embeddings-bedrock==0.8.0
+boto3==1.40.61
+
+# --- Vector Database & Search ---
+llama-index-vector-stores-pinecone==0.8.0
+pinecone==7.3.0
+tavily-python==0.7.23
+
+# --- Data Parsing & Ingestion ---
+llama-parse==0.6.54
+llama-index-readers-llama-parse==0.6.0
+python-dotenv==1.2.2
+
+# --- UI & Frontend ---
+streamlit==1.55.0
+pandas==2.3.3
+
+# --- Observability & Tracing (AVP-Level Signal) ---
+arize-phoenix==13.15.0
+openinference-instrumentation-llama-index==4.3.9
+llama-index-callbacks-arize-phoenix==0.7.0
